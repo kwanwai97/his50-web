@@ -1,0 +1,24 @@
+time,user,action,direction,price,pnl_pts,pnl_val,note
+19:00:11,AI,open,SHORT,23446,0.0,0,conf0.10
+19:01:05,MSE,open,LONG,23451,0.0,0, conf0.39 [enhanced: ML預測(0.39)]
+19:01:05,MSE,close,,23451,0.0,-50,
+19:16:06,MSE,open,LONG,23458,0.0,0, conf0.66 [enhanced: ML預測(0.66)]
+19:16:06,MSE,close,,23458,0.0,-50,
+19:31:06,MSE,open,SHORT,23433,0.0,0, conf0.87 [enhanced: ML預測(0.87)]
+19:31:06,MSE,close,,23433,-0.0,-50,
+20:01:06,MSE,open,SHORT,23443,0.0,0, conf0.55 [enhanced: ML預測(0.55)]
+20:01:06,MSE,close,,23443,-0.0,-50,
+20:16:07,MSE,open,SHORT,23422,0.0,0, conf0.86 [enhanced: ML預測(0.86)]
+20:16:07,MSE,close,,23422,-0.0,-50,
+20:18:10,AI,close,,23415,31.0,1500,
+20:18:10,AI,close,,23415,31.0,1500,
+20:18:11,AI,close,,23416,30.0,1450,
+20:18:11,AI,close,,23415,31.0,1500,
+21:13:20,MANUAL,open,LONG,23424,0.0,0,
+21:13:57,MANUAL,close,,23435,11.0,500,
+21:31:53,MSE,open,SHORT,23514,0.0,0,回歸做空 conf0.45
+21:33:35,MSE,close,,23547,-33.0,-1700,
+21:43:35,MSE,open,SHORT,23600,0.0,0,回歸做空 conf0.80
+23:34:10,MSE,close,,23512,88.0,4350,
+23:43:33,MSE,open,SHORT,23496,0.0,0,回歸做空 conf0.72 [enhanced: 回歸做空 + ML預測(0.95)]
+23:57:03,MSE,close,,23527,-31.0,-1600,

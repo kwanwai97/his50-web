@@ -1,0 +1,22 @@
+time,user,action,direction,price,pnl_pts,pnl_val,note
+00:03:01,MSE,close,,23408,-31.0,-1600,
+00:23:48,MSE,open,LONG,23435,0.0,0,突破向上 conf0.64
+00:41:56,MSE,close,,23404,-31.0,-1600,
+09:17:00,AI,open,SHORT,23442,0.0,0,conf0.30
+09:25:48,AI,close,,23351,91.0,4500,
+09:30:49,MSE,open,LONG,23272,0.0,0,回歸做多 conf0.51
+09:31:22,MSE,close,,23335,63.0,3100,
+09:46:23,MSE,open,SHORT,23099,0.0,0,突破向下 conf1.00
+09:58:12,MSE,close,,23154,-55.0,-2800,
+10:03:13,MSE,open,LONG,23096,0.0,0,回歸做多 conf0.80
+11:17:50,MSE,close,,23235,139.0,6900,
+11:32:52,MSE,open,LONG,23133,0.0,0,回歸做多 conf0.80
+11:40:29,MSE,close,,23061,-72.0,-3650,
+11:45:29,MSE,open,SHORT,23043,0.0,0,突破向下 conf1.00
+11:56:01,mse,force_close,,23097,-54.0,-2750,session_end_force_close
+13:10:05,AI,open,LONG,23061,0.0,0,conf0.31
+16:26:00,ai,force_close,,23081,20.0,950,session_end_force_close
+20:30:38,AI,open,SHORT,23133,0.0,0,conf0.32
+21:54:32,MSE,open,SHORT,22937,0.0,0,突破向下 conf0.84
+21:54:32,AI,close,,22937,196.0,9750,
+22:01:10,MSE,close,,22976,-39.0,-2000,

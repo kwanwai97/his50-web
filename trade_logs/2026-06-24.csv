@@ -1,0 +1,84 @@
+time,user,action,direction,price,pnl_pts,pnl_val,note
+00:02:04,MSE,open,SHORT,23539,0.0,0,回歸做空 conf0.57
+00:45:00,MSE,close,,23573,-34.0,-1750,
+00:50:00,MSE,open,SHORT,23564,0.0,0,回歸做空 conf0.70
+02:42:44,MSE,close,,23492,72.0,3550,
+02:47:45,MSE,open,SHORT,23494,0.0,0,回歸做空 conf0.49 [enhanced: 回歸做空 + ML預測(0.54)]
+02:56:00,mse,force_close,,23484,10.0,450,session_end_force_close
+09:15:59,AI,open,LONG,23458,0.0,0,conf0.30
+09:15:59,MSE,open,LONG,23458,0.0,0,回歸做多 conf0.46
+09:18:07,AI,open,LONG,23439,0.0,0,conf0.32
+09:18:07,MSE,open,LONG,23439,0.0,0,回歸做多 conf0.47
+09:21:02,MSE,close,,23487,48.0,2350,
+09:22:03,MSE,close,,23506,48.0,2350,
+09:27:07,MSE,open,LONG,23458,0.0,0,回歸做多 conf0.46
+09:30:06,MECH100,open,SHORT,23430,0.0,0,100pt SELL filled @ 23430 (pend 23433)
+09:30:06,MECH100,close,,23430,-0.0,-50,
+09:30:08,MSE,close,,23425,-33.0,-1700,
+09:31:54,MSE,open,LONG,23441,0.0,0,回歸做多 conf0.47
+09:33:10,MSE,close,,23491,50.0,2450,
+09:36:42,MSE,open,LONG,23457,0.0,0,回歸做多 conf0.46
+09:41:47,MSE,close,,23509,52.0,2550,
+09:48:55,MSE,open,LONG,23441,0.0,0,回歸做多 conf0.47
+09:50:41,MSE,close,,23492,51.0,2500,
+09:59:05,AI,close,,23408,-50.0,-2550,
+10:00:01,AI,close,,23382,-57.0,-2900,
+10:15:59,MSE,open,LONG,23374,0.0,0,回歸做多 conf0.80
+10:18:08,MSE,open,LONG,23386,0.0,0,回歸做多 conf0.74
+10:21:30,MSE,close,,23338,-48.0,-2450,
+10:21:44,MECH200,open,SHORT,23330,0.0,0,200pt SELL filled @ 23330 (pend 23332)
+10:21:44,MECH200,close,,23330,-0.0,-50,
+10:24:04,MSE,close,,23320,-54.0,-2750,
+10:26:31,MECH200,open,SHORT,23317,0.0,0,200pt SELL filled @ 23317 (pend 23332)
+10:26:31,MECH200,close,,23317,-0.0,-50,
+10:29:05,MSE,open,SHORT,23313,0.0,0,突破向下 conf0.96 [enhanced: 突破向下 + ML預測(0.94)]
+10:32:35,MSE,close,,23345,-32.0,-1650,
+10:37:36,MSE,open,LONG,23335,0.0,0,回歸做多 conf0.80
+10:41:31,MSE,open,LONG,23307,0.0,0,回歸做多 conf0.80
+10:51:05,MSE,close,,23278,-57.0,-2900,
+11:16:00,MSE,open,SHORT,23276,0.0,0,突破向下 conf1.00 [enhanced: 突破向下 + ML預測(0.91)]
+11:28:41,MSE,close,,23314,-38.0,-1950,
+11:33:41,MSE,open,LONG,23380,0.0,0,回歸做多 conf0.80
+11:46:54,MSE,close,,23334,-46.0,-2350,
+11:51:54,MSE,open,LONG,23345,0.0,0,回歸做多 conf0.80
+11:56:00,mse,force_close,,23320,-25.0,-1300,session_end_force_close
+11:56:00,mse,force_close,,23320,13.0,600,session_end_force_close
+13:00:39,MSE,open,SHORT,23323,0.0,0,回歸做多 conf1.00 [enhanced: 多框架對齊(1.00) + ML預測(0.86)]
+13:18:23,MSE,close,,23368,-45.0,-2300,
+13:18:42,AI,open,SHORT,23377,0.0,0,conf0.30
+13:21:37,MSE,open,LONG,23421,0.0,0,突破向上 conf0.45
+13:23:23,AI,open,SHORT,23410,0.0,0,conf0.41
+13:23:23,MSE,open,LONG,23410,0.0,0,突破向上 conf0.47
+13:23:34,MECH100,open,LONG,23430,0.0,0,100pt BUY filled @ 23430 (pend 23426)
+13:23:34,MECH100,close,,23430,0.0,-50,
+13:23:34,AI,close,,23430,-53.0,-2700,
+13:24:04,MSE,close,,23440,30.0,1450,
+13:25:08,MSE,close,,23459,38.0,1850,
+13:25:13,AI,close,,23460,-50.0,-2550,
+13:31:00,MSE,open,LONG,23433,0.0,0,突破向上 conf0.59
+13:33:10,MECH150,open,LONG,23464,0.0,0,150pt BUY filled @ 23464 (pend 23462)
+13:33:10,MECH150,close,,23464,0.0,-50,
+13:35:14,MSE,open,LONG,23465,0.0,0,突破向上 conf0.62
+13:36:00,MSE,close,,23477,44.0,2150,
+13:38:23,MSE,close,,23503,38.0,1850,
+13:41:00,MSE,open,LONG,23530,0.0,0,突破向上 conf0.87
+13:42:07,MSE,close,,23491,-39.0,-2000,
+14:26:35,MSE,open,SHORT,23458,0.0,0,回歸做空 conf0.47
+14:26:39,MSE,open,SHORT,23456,0.0,0,回歸做空 conf0.46
+14:48:02,MSE,close,,23419,37.0,1800,
+15:02:42,MSE,close,,23410,48.0,2350,
+19:20:19,AI,open,LONG,23305,0.0,0,conf0.30
+19:20:19,AI,open,LONG,23302,0.0,0,conf0.31
+19:20:41,MSE,open,LONG,23300,0.0,0,回歸做多 conf0.45
+19:20:41,MSE,open,LONG,23300,0.0,0,回歸做多 conf0.45
+19:37:21,MSE,close,,23336,36.0,1750,
+20:32:15,MSE,open,LONG,23299,0.0,0,回歸做多 conf0.46
+21:12:16,MSE,close,,23267,-32.0,-1650,
+21:30:10,MSE,open,LONG,23379,0.0,0,突破向上 conf0.78 [enhanced: 突破向上 + 多框架對齊(1.00)]
+21:32:33,AI,close,,23396,94.0,4650,
+21:32:48,MSE,close,,23410,31.0,1500,
+21:47:49,MSE,open,LONG,23387,0.0,0,突破向上 conf0.45
+21:51:53,MSE,close,,23424,37.0,1800,
+21:56:55,MSE,open,LONG,23434,0.0,0,突破向上 conf0.58
+22:20:09,MSE,close,,23401,-33.0,-1700,
+23:29:42,MSE,open,LONG,23439,0.0,0,突破向上 conf0.64
